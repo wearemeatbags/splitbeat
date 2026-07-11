@@ -1,0 +1,510 @@
+/* The three channels. Each [data-theme] block defines the full token
+   contract from spec 1.4 (values from 2b / 3b / 4b) plus font families.
+   Token blocks use a bare [data-theme] selector so the settings channel
+   cards can re-scope them; component overrides use html[data-theme] so
+   they only follow the ACTIVE theme. */
+
+/* ============================== CH 01 HOT PRESS ========================= */
+
+[data-theme='hot-press'] {
+  --bg: #f3e9d7;
+  --bg-deep: #e9dcc2;
+  --panel: #faf3e4;
+  --panel-2: #ede1c8;
+  --ink: #1f1a14;
+  --text-muted: #6b5f4d;
+  --text-dim: #a2937c;
+  --line: rgba(31, 26, 20, 0.18);
+  --accent: #c8342a;
+  --lane-1: #c8342a;
+  --lane-2: #2456a8;
+  --lane-3: #b3830f;
+  --lane-4: #2e6b45;
+  --danger: #a8231b;
+  --success: #2e6b45;
+  --focus-fill: linear-gradient(90deg, #2e6b45, #4b8a5f);
+  --focus-track: rgba(31, 26, 20, 0.12);
+  --focus-caution: #b3830f;
+  --focus-ring: #2456a8;
+  --scrim: rgba(243, 233, 215, 0.82);
+  --radius-s: 3px;
+  --radius-m: 6px;
+  --radius-l: 10px;
+  --shadow-1: 0 1px 0 rgba(31, 26, 20, 0.28);
+  --shadow-2: 0 10px 26px rgba(84, 66, 42, 0.22);
+  --j-perfect: #1f1a14;
+  --j-great: #2456a8;
+  --j-good: #b3830f;
+  --j-miss: #a8231b;
+
+  --font-display: 'Abril Fatface', serif;
+  --font-body: 'Courier Prime', monospace;
+  --font-numeral: 'Courier Prime', monospace;
+  --question-weight: 700;
+  --caps-tracking: 0.14em;
+  --numeral-tracking: normal;
+  --ease-char: var(--ease-snap);
+
+  /* Halftone dots for --panel-2 surfaces. */
+  --panel2-texture: radial-gradient(rgba(31, 26, 20, 0.05) 1px, transparent 1px);
+  --panel2-texture-size: 6px 6px;
+}
+
+/* Paper fiber: two crossed hairline grids over everything. */
+html[data-theme='hot-press'] body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  pointer-events: none;
+  background-image:
+    repeating-linear-gradient(0deg, rgba(31, 26, 20, 0.03) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgba(31, 26, 20, 0.03) 0 1px, transparent 1px 3px);
+}
+
+/* Warm vignette. */
+html[data-theme='hot-press'] body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 89;
+  pointer-events: none;
+  background: radial-gradient(ellipse at center, transparent 62%, rgba(84, 66, 42, 0.16));
+}
+
+/* The seam as a fold guide: 2px dashed ink, dash 6/4. */
+html[data-theme='hot-press'] .split-stage::before {
+  background: repeating-linear-gradient(to bottom, var(--ink) 0 6px, transparent 6px 10px);
+}
+
+/* Registration cross marks in the stage corners. */
+html[data-theme='hot-press'] .reg-mark {
+  display: block;
+}
+
+/* Letterpress: 2px ink borders on primary elements; presses deboss. */
+html[data-theme='hot-press'] .start-button,
+html[data-theme='hot-press'] .btn-primary,
+html[data-theme='hot-press'] .btn-secondary,
+html[data-theme='hot-press'] .answer-button,
+html[data-theme='hot-press'] .difficulty-picker,
+html[data-theme='hot-press'] .icon-button,
+html[data-theme='hot-press'] .key-cap {
+  border: 2px solid var(--ink);
+  box-shadow: var(--shadow-1);
+}
+
+html[data-theme='hot-press'] .key-cap {
+  border-bottom-width: 3px;
+}
+
+html[data-theme='hot-press'] .start-button:active,
+html[data-theme='hot-press'] .btn:active,
+html[data-theme='hot-press'] .answer-button:active:not(:disabled) {
+  box-shadow: inset 0 2px 0 rgba(31, 26, 20, 0.28);
+  transform: translateY(1px);
+}
+
+/* Motion character: the stamp. */
+html[data-theme='hot-press'] .judgment.show {
+  animation-name: judgment-stamp;
+}
+
+@keyframes judgment-stamp {
+  0% {
+    opacity: 0;
+    transform: scale(1.45);
+  }
+  20.7% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  65.5% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1);
+  }
+}
+
+html[data-theme='hot-press'] .countdown-value.tick {
+  animation-name: count-stamp;
+}
+
+@keyframes count-stamp {
+  0% {
+    opacity: 0;
+    transform: scale(1.5);
+  }
+  12% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+}
+
+html[data-theme='hot-press'] .result-grade.animate {
+  animation-name: grade-stamp;
+}
+
+@keyframes grade-stamp {
+  0% {
+    opacity: 0;
+    transform: scale(1.5);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ============================ CH 02 NIGHT SIGNAL ======================== */
+
+[data-theme='night-signal'] {
+  --bg: #030805;
+  --bg-deep: #010402;
+  --panel: #06110a;
+  --panel-2: #0a1c11;
+  --ink: #d6ffe2;
+  --text-muted: #6fae86;
+  --text-dim: #3f7a57;
+  --line: rgba(61, 255, 110, 0.16);
+  --accent: #3dff6e;
+  --lane-1: #3dff6e;
+  --lane-2: #ffb84d;
+  --lane-3: #41e8d2;
+  --lane-4: #6ea8ff;
+  --danger: #ff4d3d;
+  --success: #3dff6e;
+  --focus-fill: linear-gradient(90deg, #1f9e48, #3dff6e);
+  --focus-track: rgba(61, 255, 110, 0.1);
+  --focus-caution: #ffb84d;
+  --focus-ring: #ffb84d;
+  --scrim: rgba(1, 4, 2, 0.78);
+  --radius-s: 2px;
+  --radius-m: 2px;
+  --radius-l: 4px;
+  --shadow-1: 0 0 12px rgba(61, 255, 110, 0.22);
+  --shadow-2: 0 0 28px rgba(61, 255, 110, 0.14);
+  --j-perfect: #3dff6e;
+  --j-great: #41e8d2;
+  --j-good: #6fae86;
+  --j-miss: #ff4d3d;
+
+  --font-display: 'VT323', monospace;
+  --font-body: 'IBM Plex Mono', monospace;
+  --font-numeral: 'IBM Plex Mono', monospace;
+  --question-weight: 600;
+  --caps-tracking: 0.2em;
+  --numeral-tracking: normal;
+  --ease-char: var(--ease-snap);
+
+  --panel2-texture: none;
+  --panel2-texture-size: auto;
+}
+
+/* Scanlines with phosphor breathing (7s, 0.985 to 1). */
+html[data-theme='night-signal'] body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  pointer-events: none;
+  background: repeating-linear-gradient(to bottom, transparent 0 2px, rgba(0, 0, 0, 0.28) 3px);
+  opacity: 0.5;
+  animation: phosphor-breathe 7s ease-in-out infinite;
+}
+
+@keyframes phosphor-breathe {
+  0%,
+  100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 0.4925;
+  }
+}
+
+/* Curved-tube vignette. */
+html[data-theme='night-signal'] body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 89;
+  pointer-events: none;
+  background: radial-gradient(ellipse 120% 100% at center, transparent 55%, rgba(0, 0, 0, 0.55));
+}
+
+/* The seam as a scope trace: 2px accent at 45% with a glow. */
+html[data-theme='night-signal'] .split-stage::before {
+  background: color-mix(in srgb, var(--accent) 45%, transparent);
+  box-shadow: 0 0 6px var(--accent);
+}
+
+/* Motion character: steppy, single-frame flicker. */
+html[data-theme='night-signal'] .judgment.show {
+  animation-name: judgment-flicker;
+  animation-timing-function: steps(2, jump-none);
+}
+
+@keyframes judgment-flicker {
+  0% {
+    opacity: 0;
+  }
+  8% {
+    opacity: 1;
+  }
+  13% {
+    opacity: 0.25;
+  }
+  20.7% {
+    opacity: 1;
+  }
+  65.5% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+html[data-theme='night-signal'] .countdown-value.tick {
+  animation-name: count-flicker;
+  animation-timing-function: steps(2, jump-none);
+}
+
+@keyframes count-flicker {
+  0% {
+    opacity: 0;
+  }
+  5% {
+    opacity: 1;
+  }
+  9% {
+    opacity: 0.25;
+  }
+  12% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.4;
+  }
+}
+
+html[data-theme='night-signal'] .result-grade.animate {
+  animation-name: grade-flicker;
+  animation-timing-function: steps(3, jump-none);
+}
+
+@keyframes grade-flicker {
+  0% {
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  45% {
+    opacity: 0.3;
+  }
+  60% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+html[data-theme='night-signal'] .dual-toast.show {
+  animation-timing-function: steps(3, jump-none);
+}
+
+/* ============================= CH 03 PRIMETIME ========================== */
+
+[data-theme='primetime'] {
+  --bg: #180733;
+  --bg-deep: #0e0420;
+  --panel: #241047;
+  --panel-2: #2e1657;
+  --ink: #fff4e6;
+  --text-muted: #b9a3e0;
+  --text-dim: #7d64ab;
+  --line: rgba(255, 199, 61, 0.22);
+  --accent: #ffc73d;
+  --lane-1: #ff4fa0;
+  --lane-2: #ffc73d;
+  --lane-3: #35d6ff;
+  --lane-4: #9dff3d;
+  --danger: #ff3355;
+  --success: #4dff88;
+  --focus-fill: linear-gradient(90deg, #ff4fa0, #ffc73d);
+  --focus-track: rgba(255, 244, 230, 0.1);
+  --focus-caution: #ff9d3d;
+  --focus-ring: #35d6ff;
+  --scrim: rgba(14, 4, 32, 0.8);
+  --radius-s: 8px;
+  --radius-m: 14px;
+  --radius-l: 22px;
+  --shadow-1: 0 6px 18px rgba(10, 2, 26, 0.5);
+  --shadow-2: 0 16px 44px rgba(10, 2, 26, 0.6), 0 0 24px rgba(255, 199, 61, 0.12);
+  --j-perfect: #ffc73d;
+  --j-great: #35d6ff;
+  --j-good: #b9a3e0;
+  --j-miss: #ff3355;
+
+  --font-display: 'Bungee', sans-serif;
+  --font-body: 'Rubik', sans-serif;
+  --font-numeral: 'Bungee', sans-serif;
+  --question-weight: 600;
+  --caps-tracking: 0.14em;
+  --numeral-tracking: 0.02em;
+  --ease-char: var(--ease-pop);
+
+  --panel2-texture: none;
+  --panel2-texture-size: auto;
+}
+
+/* Spotlight wash behind everything. */
+html[data-theme='primetime'] body {
+  background-image:
+    radial-gradient(circle at 20% 0%, rgba(255, 79, 160, 0.14), transparent 45%),
+    radial-gradient(circle at 80% 0%, rgba(53, 214, 255, 0.12), transparent 45%);
+}
+
+/* Vignette. */
+html[data-theme='primetime'] body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 89;
+  pointer-events: none;
+  background: radial-gradient(transparent 60%, rgba(10, 2, 26, 0.5));
+}
+
+/* The seam as a lit marquee strip: 2px solid flanked by 1px dotted lines. */
+html[data-theme='primetime'] .split-stage::before {
+  width: 8px;
+  transform: translateX(4px);
+  background:
+    linear-gradient(var(--accent), var(--accent)) 50% 0 / 2px 100% no-repeat,
+    repeating-linear-gradient(to bottom, var(--accent) 0 2px, transparent 2px 6px) 0 0 / 1px 100%
+      no-repeat,
+    repeating-linear-gradient(to bottom, var(--accent) 0 2px, transparent 2px 6px) 100% 0 / 1px
+      100% no-repeat;
+}
+
+/* Marquee borders on hero panels. */
+html[data-theme='primetime'] .start-button,
+html[data-theme='primetime'] .dual-toast,
+html[data-theme='primetime'] .result-grade {
+  border: 3px dotted var(--accent);
+}
+
+html[data-theme='primetime'] .result-grade {
+  border-radius: var(--radius-l);
+  padding: 0 var(--sp-4);
+}
+
+/* Rubik weights: question copy 600 (set via token), stat labels 600 caps. */
+html[data-theme='primetime'] .stat-tile .caps {
+  font-weight: 600;
+}
+
+/* Motion character: springy pop. */
+html[data-theme='primetime'] .judgment.show {
+  animation-name: judgment-pop;
+}
+
+@keyframes judgment-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  20.7% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  65.5% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1);
+  }
+}
+
+html[data-theme='primetime'] .countdown-value.tick {
+  animation-name: count-pop;
+}
+
+@keyframes count-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  12% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+}
+
+/* The grade letter slams in from scale 1.6. */
+html[data-theme='primetime'] .result-grade.animate {
+  animation-name: grade-slam;
+}
+
+@keyframes grade-slam {
+  0% {
+    opacity: 0;
+    transform: scale(1.6);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* The toast bounces in from above. */
+html[data-theme='primetime'] .dual-toast.show {
+  animation-name: toast-bounce;
+}
+
+@keyframes toast-bounce {
+  0% {
+    opacity: 0;
+    transform: translate(50%, calc(-50% - 40px));
+  }
+  15.4% {
+    opacity: 1;
+    transform: translate(50%, -50%);
+  }
+  84.6% {
+    opacity: 1;
+    transform: translate(50%, -50%);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(50%, -50%);
+  }
+}
+
+/* -------------------------------------------------------- Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-theme='night-signal'] body::before {
+    animation: none;
+  }
+}

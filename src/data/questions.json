@@ -1,0 +1,794 @@
+[
+  {
+    "category": "World",
+    "prompt": "What is the capital of Australia?",
+    "answers": [
+      "Sydney",
+      "Canberra",
+      "Melbourne",
+      "Perth"
+    ],
+    "correct": 1
+  },
+  {
+    "category": "Science",
+    "prompt": "Which chemical symbol represents gold?",
+    "answers": [
+      "Ag",
+      "Gd",
+      "Au",
+      "Go"
+    ],
+    "correct": 2
+  },
+  {
+    "category": "Space",
+    "prompt": "Which planet is the largest in our solar system?",
+    "answers": [
+      "Saturn",
+      "Jupiter",
+      "Neptune",
+      "Earth"
+    ],
+    "correct": 1
+  },
+  {
+    "category": "Art",
+    "prompt": "Who painted The Starry Night?",
+    "answers": [
+      "Claude Monet",
+      "Pablo Picasso",
+      "Vincent van Gogh",
+      "Edvard Munch"
+    ],
+    "correct": 2
+  },
+  {
+    "category": "Computing",
+    "prompt": "What is binary 1010 in decimal?",
+    "answers": [
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "correct": 1
+  },
+  {
+    "category": "History",
+    "prompt": "In what year did Apollo 11 land on the Moon?",
+    "answers": [
+      "1965",
+      "1967",
+      "1969",
+      "1971"
+    ],
+    "correct": 2
+  },
+  {
+    "category": "Biology",
+    "prompt": "Which organ pumps blood through the human body?",
+    "answers": [
+      "Liver",
+      "Lung",
+      "Kidney",
+      "Heart"
+    ],
+    "correct": 3
+  },
+  {
+    "category": "Math",
+    "prompt": "What is the smallest prime number?",
+    "answers": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correct": 2
+  },
+  {
+    "category": "Earth",
+    "prompt": "Which is the largest ocean on Earth?",
+    "answers": [
+      "Atlantic",
+      "Indian",
+      "Pacific",
+      "Arctic"
+    ],
+    "correct": 2
+  },
+  {
+    "category": "Math",
+    "prompt": "What is the square root of 144?",
+    "answers": [
+      "10",
+      "11",
+      "12",
+      "14"
+    ],
+    "correct": 2
+  },
+  {
+    "category": "Science",
+    "prompt": "Which gas do plants absorb during photosynthesis?",
+    "answers": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon dioxide",
+      "Hydrogen"
+    ],
+    "correct": 2
+  },
+  {
+    "category": "Books",
+    "prompt": "Who wrote Frankenstein?",
+    "answers": [
+      "Jane Austen",
+      "Mary Shelley",
+      "Emily Bronte",
+      "George Eliot"
+    ],
+    "correct": 1
+  },
+  {
+    "category": "Chemistry",
+    "prompt": "Which element has atomic number 6?",
+    "answers": [
+      "Carbon",
+      "Oxygen",
+      "Boron",
+      "Nitrogen"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Games",
+    "prompt": "How many pieces does each player start with in chess?",
+    "answers": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "correct": 2
+  },
+  {
+    "category": "Space",
+    "prompt": "Which planet has the shortest year?",
+    "answers": [
+      "Venus",
+      "Mars",
+      "Mercury",
+      "Jupiter"
+    ],
+    "correct": 2
+  },
+  {
+    "category": "Geometry",
+    "prompt": "How many degrees are in a triangle's interior angles?",
+    "answers": [
+      "90",
+      "180",
+      "270",
+      "360"
+    ],
+    "correct": 1
+  },
+  {
+    "category": "Numbers",
+    "prompt": "What value does the Roman numeral XL represent?",
+    "answers": [
+      "30",
+      "40",
+      "50",
+      "60"
+    ],
+    "correct": 1
+  },
+  {
+    "category": "Web",
+    "prompt": "What does CSS stand for?",
+    "answers": [
+      "Creative Style System",
+      "Cascading Style Sheets",
+      "Computer Sheet Syntax",
+      "Color Style Source"
+    ],
+    "correct": 1
+  },
+  {
+    "category": "Nature",
+    "prompt": "What is the fastest land animal?",
+    "answers": [
+      "Pronghorn",
+      "Lion",
+      "Cheetah",
+      "Ostrich"
+    ],
+    "correct": 2
+  },
+  {
+    "category": "History",
+    "prompt": "Which country gifted the Statue of Liberty to the United States?",
+    "answers": [
+      "France",
+      "Spain",
+      "Italy",
+      "Canada"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "World",
+    "prompt": "What is the capital of Japan?",
+    "answers": [
+      "Tokyo",
+      "Osaka",
+      "Kyoto",
+      "Yokohama"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "World",
+    "prompt": "What is the capital of Canada?",
+    "answers": [
+      "Toronto",
+      "Ottawa",
+      "Vancouver",
+      "Montreal"
+    ],
+    "correct": 1
+  },
+  {
+    "category": "World",
+    "prompt": "What is the capital of Egypt?",
+    "answers": [
+      "Alexandria",
+      "Giza",
+      "Cairo",
+      "Luxor"
+    ],
+    "correct": 2
+  },
+  {
+    "category": "Science",
+    "prompt": "What is the chemical formula for water?",
+    "answers": [
+      "CO2",
+      "O2",
+      "H2O2",
+      "H2O"
+    ],
+    "correct": 3
+  },
+  {
+    "category": "Science",
+    "prompt": "How many bones are in the adult human body?",
+    "answers": [
+      "206",
+      "186",
+      "226",
+      "246"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Science",
+    "prompt": "Which gas makes up most of the Sun?",
+    "answers": [
+      "Helium",
+      "Hydrogen",
+      "Oxygen",
+      "Nitrogen"
+    ],
+    "correct": 1
+  },
+  {
+    "category": "Space",
+    "prompt": "How many moons does Mars have?",
+    "answers": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "correct": 2
+  },
+  {
+    "category": "Space",
+    "prompt": "Which planet is known as the Red Planet?",
+    "answers": [
+      "Venus",
+      "Mercury",
+      "Jupiter",
+      "Mars"
+    ],
+    "correct": 3
+  },
+  {
+    "category": "Space",
+    "prompt": "Which galaxy contains our solar system?",
+    "answers": [
+      "Milky Way",
+      "Andromeda",
+      "Triangulum",
+      "Whirlpool"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Art",
+    "prompt": "Who painted the Mona Lisa?",
+    "answers": [
+      "Michelangelo",
+      "Leonardo da Vinci",
+      "Raphael",
+      "Donatello"
+    ],
+    "correct": 1
+  },
+  {
+    "category": "Art",
+    "prompt": "Who sculpted the statue of David?",
+    "answers": [
+      "Donatello",
+      "Bernini",
+      "Michelangelo",
+      "Rodin"
+    ],
+    "correct": 2
+  },
+  {
+    "category": "Art",
+    "prompt": "Which art movement is Salvador Dali linked to?",
+    "answers": [
+      "Cubism",
+      "Impressionism",
+      "Fauvism",
+      "Surrealism"
+    ],
+    "correct": 3
+  },
+  {
+    "category": "Computing",
+    "prompt": "Who is called the father of computers?",
+    "answers": [
+      "Charles Babbage",
+      "Alan Turing",
+      "Ada Lovelace",
+      "Bill Gates"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Computing",
+    "prompt": "What does RAM stand for?",
+    "answers": [
+      "Read Access Memory",
+      "Random Access Memory",
+      "Rapid Access Module",
+      "Remote Active Memory"
+    ],
+    "correct": 1
+  },
+  {
+    "category": "Computing",
+    "prompt": "Which company created the iPhone?",
+    "answers": [
+      "Samsung",
+      "Google",
+      "Apple",
+      "Microsoft"
+    ],
+    "correct": 2
+  },
+  {
+    "category": "History",
+    "prompt": "Who was the first US President?",
+    "answers": [
+      "John Adams",
+      "Thomas Jefferson",
+      "Abraham Lincoln",
+      "George Washington"
+    ],
+    "correct": 3
+  },
+  {
+    "category": "History",
+    "prompt": "In what year did World War II end?",
+    "answers": [
+      "1945",
+      "1943",
+      "1944",
+      "1946"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "History",
+    "prompt": "In what year did the Berlin Wall fall?",
+    "answers": [
+      "1987",
+      "1989",
+      "1991",
+      "1993"
+    ],
+    "correct": 1
+  },
+  {
+    "category": "Biology",
+    "prompt": "How many chambers does the human heart have?",
+    "answers": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct": 2
+  },
+  {
+    "category": "Biology",
+    "prompt": "What is the largest organ in the human body?",
+    "answers": [
+      "Liver",
+      "Lungs",
+      "Heart",
+      "Skin"
+    ],
+    "correct": 3
+  },
+  {
+    "category": "Math",
+    "prompt": "What is Pi rounded to two decimals?",
+    "answers": [
+      "3.14",
+      "3.12",
+      "3.16",
+      "3.41"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Math",
+    "prompt": "How many sides does a hexagon have?",
+    "answers": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct": 1
+  },
+  {
+    "category": "Earth",
+    "prompt": "How many continents are there?",
+    "answers": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct": 2
+  },
+  {
+    "category": "Earth",
+    "prompt": "What is the largest continent by area?",
+    "answers": [
+      "Africa",
+      "North America",
+      "Europe",
+      "Asia"
+    ],
+    "correct": 3
+  },
+  {
+    "category": "Chemistry",
+    "prompt": "What is the chemical symbol for sodium?",
+    "answers": [
+      "Na",
+      "So",
+      "Sd",
+      "Sn"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Chemistry",
+    "prompt": "What gas makes up most of Earth's air?",
+    "answers": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon dioxide",
+      "Argon"
+    ],
+    "correct": 1
+  },
+  {
+    "category": "Books",
+    "prompt": "Who wrote Romeo and Juliet?",
+    "answers": [
+      "Charles Dickens",
+      "Mark Twain",
+      "William Shakespeare",
+      "Oscar Wilde"
+    ],
+    "correct": 2
+  },
+  {
+    "category": "Books",
+    "prompt": "Who wrote the Harry Potter series?",
+    "answers": [
+      "Roald Dahl",
+      "C.S. Lewis",
+      "Suzanne Collins",
+      "J.K. Rowling"
+    ],
+    "correct": 3
+  },
+  {
+    "category": "Books",
+    "prompt": "Who wrote the novel 1984?",
+    "answers": [
+      "George Orwell",
+      "Aldous Huxley",
+      "Ray Bradbury",
+      "H.G. Wells"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Games",
+    "prompt": "How many squares are on a chessboard?",
+    "answers": [
+      "32",
+      "64",
+      "48",
+      "100"
+    ],
+    "correct": 1
+  },
+  {
+    "category": "Games",
+    "prompt": "How many dice are used in Yahtzee?",
+    "answers": [
+      "4",
+      "6",
+      "5",
+      "3"
+    ],
+    "correct": 2
+  },
+  {
+    "category": "Geometry",
+    "prompt": "How many sides does an octagon have?",
+    "answers": [
+      "6",
+      "7",
+      "9",
+      "8"
+    ],
+    "correct": 3
+  },
+  {
+    "category": "Numbers",
+    "prompt": "What value is Roman numeral C?",
+    "answers": [
+      "100",
+      "50",
+      "500",
+      "1000"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Nature",
+    "prompt": "What is the largest mammal on Earth?",
+    "answers": [
+      "African elephant",
+      "Blue whale",
+      "Sperm whale",
+      "Giraffe"
+    ],
+    "correct": 1
+  },
+  {
+    "category": "Nature",
+    "prompt": "What is a group of lions called?",
+    "answers": [
+      "Pack",
+      "Herd",
+      "Flock",
+      "Pride"
+    ],
+    "correct": 3
+  },
+  {
+    "category": "Nature",
+    "prompt": "What is the tallest animal in the world?",
+    "answers": [
+      "Giraffe",
+      "Elephant",
+      "Ostrich",
+      "Camel"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Music",
+    "prompt": "How many strings does a standard guitar have?",
+    "answers": [
+      "4",
+      "6",
+      "5",
+      "7"
+    ],
+    "correct": 1
+  },
+  {
+    "category": "Music",
+    "prompt": "How many keys are on a standard piano?",
+    "answers": [
+      "76",
+      "82",
+      "96",
+      "88"
+    ],
+    "correct": 3
+  },
+  {
+    "category": "Music",
+    "prompt": "Which composer wrote symphonies while deaf?",
+    "answers": [
+      "Beethoven",
+      "Mozart",
+      "Bach",
+      "Brahms"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Food",
+    "prompt": "What is the main ingredient in hummus?",
+    "answers": [
+      "Lentils",
+      "Chickpeas",
+      "Black beans",
+      "Peas"
+    ],
+    "correct": 1
+  },
+  {
+    "category": "Food",
+    "prompt": "In which country did pizza margherita originate?",
+    "answers": [
+      "France",
+      "Greece",
+      "Spain",
+      "Italy"
+    ],
+    "correct": 3
+  },
+  {
+    "category": "Sports",
+    "prompt": "How many players are on a soccer team on field?",
+    "answers": [
+      "11",
+      "9",
+      "10",
+      "12"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Sports",
+    "prompt": "How many holes are in a standard round of golf?",
+    "answers": [
+      "9",
+      "16",
+      "20",
+      "18"
+    ],
+    "correct": 3
+  },
+  {
+    "category": "Sports",
+    "prompt": "How many rings are on the Olympic flag?",
+    "answers": [
+      "5",
+      "4",
+      "6",
+      "7"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Language",
+    "prompt": "How many letters are in the English alphabet?",
+    "answers": [
+      "24",
+      "25",
+      "28",
+      "26"
+    ],
+    "correct": 3
+  },
+  {
+    "category": "Language",
+    "prompt": "Which language has the most native speakers?",
+    "answers": [
+      "Mandarin Chinese",
+      "English",
+      "Spanish",
+      "Hindi"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Language",
+    "prompt": "What does 'bonjour' mean in English?",
+    "answers": [
+      "Goodbye",
+      "Please",
+      "Thanks",
+      "Hello"
+    ],
+    "correct": 3
+  },
+  {
+    "category": "Geography",
+    "prompt": "Which river is the longest in the world?",
+    "answers": [
+      "Nile",
+      "Amazon",
+      "Yangtze",
+      "Mississippi"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Geography",
+    "prompt": "What is the smallest country in the world?",
+    "answers": [
+      "Monaco",
+      "San Marino",
+      "Liechtenstein",
+      "Vatican City"
+    ],
+    "correct": 3
+  },
+  {
+    "category": "Geography",
+    "prompt": "Which mountain is the tallest on Earth?",
+    "answers": [
+      "Mount Everest",
+      "K2",
+      "Kangchenjunga",
+      "Denali"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Movies",
+    "prompt": "Who directed the movie Jaws?",
+    "answers": [
+      "George Lucas",
+      "James Cameron",
+      "Martin Scorsese",
+      "Steven Spielberg"
+    ],
+    "correct": 3
+  },
+  {
+    "category": "Movies",
+    "prompt": "Which studio made the first fully CGI film?",
+    "answers": [
+      "DreamWorks",
+      "Disney",
+      "Illumination",
+      "Pixar"
+    ],
+    "correct": 3
+  }
+]
